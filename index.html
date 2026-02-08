@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>3D Smart Pallet Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <div class="left-panel">
+        <h3>Smart Planner</h3>
+        
+        <label>Ürün Kodu</label>
+        <input id="productCode" placeholder="A100, B200...">
+        
+        <label>Adet (Quantity)</label>
+        <input id="productQty" type="number" placeholder="0">
+        
+        <button id="addBtn" class="add-btn">LİSTEYE EKLE</button>
+
+        <ul id="productList"></ul>
+        
+        <button id="calcBtn" class="calc-btn">PALETLERİ OLUŞTUR</button>
+        <button onclick="location.reload()" style="background:#555; color:white;">TEMİZLE</button>
+    </div>
+
+    <div class="right-panel">
+        <div id="threeContainer"></div>
+        <div id="resultText">
+            <p style="color:#888; text-align:center; margin-top:60px;">Hesaplama yapıldığında detaylar burada görünecek.</p>
+        </div>
+    </div>
+</div>
+
+<script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.158.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.158.0/examples/jsm/"
+    }
+  }
+</script>
+<script type="module" src="script.js"></script>
+</body>
+</html>

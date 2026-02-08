@@ -1,0 +1,8 @@
+{
+  "products": [
+    {"code":"1100 070 350", "boxWidth":20, "boxDepth":20, "boxHeight":5, "palletWidth":120, "palletDepth":100, "maxHeight":150},
+    {"code":"1400 090 350", "boxWidth":40, "boxDepth":20, "boxHeight":5, "palletWidth":120, "palletDepth":100, "maxHeight":150},
+    {"code":"1300 010 350", "boxWidth":35, "boxDepth":5, "boxHeight":25, "palletWidth":100, "palletDepth":80, "maxHeight":25},
+    {"code":"7100 102 004", "boxWidth":25, "boxDepth":40, "boxHeight":30, "palletWidth":150, "palletDepth":120, "maxHeight":160}
+  ]
+}
